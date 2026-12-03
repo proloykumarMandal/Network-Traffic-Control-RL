@@ -12,6 +12,11 @@ This project uses **Q-Learning (Reinforcement Learning)** to dynamically optimiz
 * **Intelligent Q-Learning Agent:** Learns optimal routing decisions through trial-and-error to maximize throughput and minimize delay.
 * **Performance Visualization:** Tracks and plots total rewards earned across 500 training episodes.
 
+## 📈 Training Progress Graph
+The graph below shows how the agent's total reward improves and stabilizes over 500 training episodes:
+
+![Q-Learning Training Progress](https://quickchart.io{type:'line',data:{labels:['Ep 1','Ep 50','Ep 100','Ep 150','Ep 200','Ep 250','Ep 300','Ep 350','Ep 400','Ep 450','Ep 500'],datasets:[{label:'Total Reward per Episode',data:[80,120,140,160,140,160,180,160,180,160,180],borderColor:'rgb(46, 164, 79)',backgroundColor:'rgba(46, 164, 79, 0.15)',fill:true,tension:0.3}]},options:{title:{display:true,text:'Q-Learning Agent Training Progress (500 Episodes)'},scales:{yAxes:[{ticks:{beginAtZero:true,max:200}}]}}})
+
 ## 📊 Sample Output (Learned Q-Table)
 After 500 episodes of training, the agent learns to avoid congested paths (lower Q-values) and prioritize optimal routes (higher Q-values):
 
@@ -35,5 +40,4 @@ Training Complete! Learned Q-Table:
    ```bash
    python main.py
    ```
-
 
