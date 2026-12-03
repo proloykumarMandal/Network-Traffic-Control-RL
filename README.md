@@ -15,7 +15,7 @@ This project uses **Q-Learning (Reinforcement Learning)** to dynamically optimiz
 ## 📈 Training Progress Graph
 The graph below shows how the agent's total reward improves and stabilizes over 500 training episodes:
 
-![Q-Learning Training Progress](https://quickchart.io)
+![Q-Learning Training Progress](chart.webp)
 
 ## 📊 Sample Output (Learned Q-Table)
 After 500 episodes of training, the agent learns to avoid congested paths (lower Q-values) and prioritize optimal routes (higher Q-values):
